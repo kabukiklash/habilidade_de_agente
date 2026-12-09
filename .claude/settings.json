@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python C:/Users/RobsonSilva-AfixGraf/claude-cognitive-kit/claude_kit_loader.py \"C:/Users/RobsonSilva-AfixGraf/Habilidade_de_agente\"",
+            "command": "python \"$CLAUDE_PROJECT_DIR/../claude-cognitive-kit/hooks/session_start_hook.py\"",
             "timeout": 30,
             "statusMessage": "Carregando Cognitive Kit do Antigravity..."
           }

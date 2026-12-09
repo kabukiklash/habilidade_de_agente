@@ -5,8 +5,11 @@
 **OBRIGATÓRIO:** Ao iniciar qualquer sessão neste projeto, executar imediatamente:
 
 ```bash
-python C:/Users/RobsonSilva-AfixGraf/claude-cognitive-kit/claude_kit_loader.py "C:/Users/RobsonSilva-AfixGraf/Habilidade_de_agente"
+# na raiz do projeto (o kit fica clonado ao lado: ../claude-cognitive-kit)
+python ../claude-cognitive-kit/claude_kit_loader.py .
 ```
+
+> O caminho relativo funciona no PC (`C:/Users/RobsonSilva-AfixGraf/`) e nas sessões na nuvem (`/home/user/`), porque nos dois lugares o kit e este projeto são pastas irmãs. O hook `SessionStart` em `.claude/settings.json` já faz isso automaticamente quando a sessão abre direto neste repositório.
 
 Isso carrega:
 - Memórias persistidas do projeto
@@ -42,13 +45,13 @@ Este projeto contém um Sistema de IA Soberana chamado **Antigravity**, composto
 ## Salvar Memória após Cada Sessão Importante
 
 ```bash
-python C:/Users/RobsonSilva-AfixGraf/claude-cognitive-kit/claude_kit_loader.py "C:/Users/RobsonSilva-AfixGraf/Habilidade_de_agente" --save "<topic>" "<content>"
+python ../claude-cognitive-kit/claude_kit_loader.py . --save "<topic>" "<content>"
 ```
 
 ## Varredura Completa (1x por semana ou após grandes mudanças)
 
 ```bash
-python C:/Users/RobsonSilva-AfixGraf/claude-cognitive-kit/claude_kit_loader.py "C:/Users/RobsonSilva-AfixGraf/Habilidade_de_agente" --full
+python ../claude-cognitive-kit/claude_kit_loader.py . --full
 ```
 
 ## Prioridades do Proprietario (Robson)
