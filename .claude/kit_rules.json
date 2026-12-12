@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "deny": [
+    {"path": "**/*_master.py", "reason": "arquivos *_master.py sao producao: so leitura (CLAUDE.md)"}
+  ],
+  "ask": [
+    {"path": "0[1-9]_*/**", "reason": "pastas 01-10 pertencem a outra plataforma: so com autorizacao explicita (CLAUDE.md)"},
+    {"path": "10_*/**", "reason": "pastas 01-10 pertencem a outra plataforma: so com autorizacao explicita (CLAUDE.md)"},
+    {"command": "git\\s+push\\b.*(--force|-f\\b)", "reason": "push forcado reescreve historico remoto"}
+  ]
+}
